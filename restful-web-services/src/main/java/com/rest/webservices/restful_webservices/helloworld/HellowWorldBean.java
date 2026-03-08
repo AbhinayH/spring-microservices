@@ -1,4 +1,4 @@
-package com.rest.webservices.restful_web_services.helloworld;
+package com.rest.webservices.restful_webservices.helloworld;
 
 public class HellowWorldBean {
      private String message;
